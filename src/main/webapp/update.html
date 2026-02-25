@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Update</title><link rel="stylesheet" href="assets/styles.css"></head>
+<body><div class="container"><div class="card"><h2>Update Employee</h2>
+<div class="grid2"><div><label>Enter Name to Load</label><input id="updateSearchName"><button id="loadForUpdateBtn" style="margin-top:8px;">Load Person Info</button></div></div>
+<form id="updateForm" class="grid3" style="margin-top:12px;">
+<div><label>Emp ID (primary)</label><input id="uEmpId" required></div>
+<div><label>Role</label><select id="uRole" required><option>Manager</option><option>Developer</option><option>HR</option><option>Analyst</option><option>Intern</option></select></div>
+<div><label>Name</label><input id="uName" required></div>
+<div><label>DOB</label><input id="uDob" type="date" required></div>
+<div><label>Salary</label><input id="uSalary" type="number" step="0.01" required></div>
+<div><label>Address</label><input id="uAddress" required></div>
+<div><label>Project Handled</label><input id="uProject" required></div>
+<div><label>Email (optional)</label><input id="uEmail" type="email"></div>
+<div style="grid-column:1 / -1;"><button type="submit" class="alt">Update and Save</button></div>
+</form>
+<div id="updateMsg"></div>
+<p><a href="main.html">Back to Main</a></p></div></div>
+<script src="assets/app.js"></script></body></html>

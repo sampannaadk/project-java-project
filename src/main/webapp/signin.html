@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="container">
+  <div class="card" style="max-width:520px;margin:26px auto;">
+    <h2>Sign In</h2>
+    <form id="signinForm">
+      <div style="margin-bottom:10px;"><label>Name or Emp ID</label><input id="identifier" required></div>
+      <div style="margin-bottom:10px;"><label>Password</label><input id="signinPassword" type="password" required></div>
+      <div class="actions" style="grid-template-columns:1fr 1fr;">
+        <button type="submit">Sign In</button>
+        <button type="button" id="clearSigninBtn" class="light">Clear</button>
+      </div>
+    </form>
+    <div id="signinMsg"></div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
